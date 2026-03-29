@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataEngineProject", "DataEngineProject\DataEngineProject.csproj", "{23710B44-1658-43A1-AFED-9C66A0D3A6CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataEngine.Api", "DataEngine.Api\DataEngine.Api.csproj", "{B1AA0ED2-345B-46C7-A01A-1D7790E23627}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23710B44-1658-43A1-AFED-9C66A0D3A6CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23710B44-1658-43A1-AFED-9C66A0D3A6CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23710B44-1658-43A1-AFED-9C66A0D3A6CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23710B44-1658-43A1-AFED-9C66A0D3A6CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1AA0ED2-345B-46C7-A01A-1D7790E23627}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1AA0ED2-345B-46C7-A01A-1D7790E23627}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1AA0ED2-345B-46C7-A01A-1D7790E23627}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1AA0ED2-345B-46C7-A01A-1D7790E23627}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {51C3196B-FF83-499C-8440-C06997FA9C38}
+	EndGlobalSection
+EndGlobal

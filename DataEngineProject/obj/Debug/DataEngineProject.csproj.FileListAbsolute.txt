@@ -1,0 +1,7 @@
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\DataEngineProject.pdb
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\DataEngineProject.csproj.AssemblyReference.cache
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\DataEngineProject.csproj.CoreCompileInputs.cache
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\DataEngineProject.pdb
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\DataEngineProject.dll.config
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\DataEngineProject.dll
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\DataEngineProject.dll

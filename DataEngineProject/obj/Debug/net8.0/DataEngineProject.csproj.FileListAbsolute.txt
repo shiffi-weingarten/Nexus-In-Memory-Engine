@@ -1,0 +1,15 @@
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.AssemblyInfoInputs.cache
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.AssemblyInfo.cs
+C:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.csproj.CoreCompileInputs.cache
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.exe
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.dll.config
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.deps.json
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.runtimeconfig.json
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.dll
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\bin\Debug\net8.0\DataEngineProject.pdb
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.dll
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\refint\DataEngineProject.dll
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.pdb
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\DataEngineProject.genruntimeconfig.cache
+c:\Users\וינגרטן\Documents\הנדסאים\שנה ב\Design Patterns\DataEngineProject\DataEngineProject\obj\Debug\net8.0\ref\DataEngineProject.dll

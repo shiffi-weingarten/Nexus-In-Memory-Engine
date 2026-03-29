@@ -1,0 +1,6 @@
+@DataEngine.Api_HostAddress = http://localhost:5046
+
+GET {{DataEngine.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
